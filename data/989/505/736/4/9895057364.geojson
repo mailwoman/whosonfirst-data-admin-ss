@@ -9,6 +9,18 @@
     "geom:bbox":"29.16791,9.22473,29.16791,9.22473",
     "geom:latitude":9.22473,
     "geom:longitude":29.16791,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Mayom",
+    "gn:country_code":"SS",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8784208,
+    "gn:latitude":9.22473,
+    "gn:longitude":29.16791,
+    "gn:modification_date":"2014-04-08",
+    "gn:name":"Mayom",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091915879 (Mayom), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8784208: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8784208"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057364,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Mayom",
     "wof:parent_id":1091915879,
     "wof:placetype":"locality",

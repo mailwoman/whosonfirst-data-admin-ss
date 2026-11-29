@@ -9,6 +9,18 @@
     "geom:bbox":"34.64689,5.46908,34.64689,5.46908",
     "geom:latitude":5.46908,
     "geom:longitude":34.64689,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Namorupus",
+    "gn:country_code":"SS",
+    "gn:dem":636,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558013,
+    "gn:latitude":5.46908,
+    "gn:longitude":34.64689,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Namorupus",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914791 (Kapoeta East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558013: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558013"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057412,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Namorupus",
     "wof:parent_id":1091914791,
     "wof:placetype":"locality",

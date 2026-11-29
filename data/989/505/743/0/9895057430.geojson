@@ -9,6 +9,18 @@
     "geom:bbox":"33.5753,4.99582,33.5753,4.99582",
     "geom:latitude":4.99582,
     "geom:longitude":33.5753,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Natikai",
+    "gn:country_code":"SS",
+    "gn:dem":565,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558033,
+    "gn:latitude":4.99582,
+    "gn:longitude":33.5753,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Natikai",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913517 (Kapoeta North), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558033: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558033"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057430,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Natikai",
     "wof:parent_id":1091913517,
     "wof:placetype":"locality",

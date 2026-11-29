@@ -9,6 +9,18 @@
     "geom:bbox":"29.93909,6.05608,29.93909,6.05608",
     "geom:latitude":6.05608,
     "geom:longitude":29.93909,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Mvolo",
+    "gn:country_code":"SS",
+    "gn:dem":466,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":369555,
+    "gn:latitude":6.05608,
+    "gn:longitude":29.93909,
+    "gn:modification_date":"2011-10-02",
+    "gn:name":"Mvolo",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091915945 (Mvolo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 369555: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/369555"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057356,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Mvolo",
     "wof:parent_id":1091915945,
     "wof:placetype":"locality",

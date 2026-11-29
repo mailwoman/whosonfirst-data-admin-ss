@@ -9,6 +9,19 @@
     "geom:bbox":"33.79151,5.12457,33.79151,5.12457",
     "geom:latitude":5.12457,
     "geom:longitude":33.79151,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mogos",
+    "gn:country_code":"SS",
+    "gn:dem":508,
+    "gn:elevation":521,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547326,
+    "gn:latitude":5.12457,
+    "gn:longitude":33.79151,
+    "gn:modification_date":"2023-07-27",
+    "gn:name":"Mogos",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914791 (Kapoeta East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547326: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547326"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057369,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Mogos",
     "wof:parent_id":1091914791,
     "wof:placetype":"locality",

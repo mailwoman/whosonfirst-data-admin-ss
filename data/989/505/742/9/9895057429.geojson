@@ -9,6 +9,18 @@
     "geom:bbox":"33.55346,5.06715,33.55346,5.06715",
     "geom:latitude":5.06715,
     "geom:longitude":33.55346,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Nakwa",
+    "gn:country_code":"SS",
+    "gn:dem":533,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558030,
+    "gn:latitude":5.06715,
+    "gn:longitude":33.55346,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Nakwa",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913517 (Kapoeta North), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558030: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558030"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057429,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Nakwa",
     "wof:parent_id":1091913517,
     "wof:placetype":"locality",

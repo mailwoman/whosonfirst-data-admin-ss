@@ -9,6 +9,19 @@
     "geom:bbox":"29.46667,4.91667,29.46667,4.91667",
     "geom:latitude":4.91667,
     "geom:longitude":29.46667,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Maridi Centre",
+    "gn:country_code":"SS",
+    "gn:dem":759,
+    "gn:elevation":750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13132870,
+    "gn:latitude":4.91667,
+    "gn:longitude":29.46667,
+    "gn:modification_date":"2024-12-05",
+    "gn:name":"Maridi Centre",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914455 (Maridi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132870: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132870"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057434,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Maridi Centre",
     "wof:parent_id":1091914455,
     "wof:placetype":"locality",

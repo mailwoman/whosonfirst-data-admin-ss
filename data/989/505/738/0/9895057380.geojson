@@ -9,6 +9,18 @@
     "geom:bbox":"33.70159,4.25553,33.70159,4.25553",
     "geom:latitude":4.25553,
     "geom:longitude":33.70159,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Ngatuba",
+    "gn:country_code":"SS",
+    "gn:dem":1782,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557976,
+    "gn:latitude":4.25553,
+    "gn:longitude":33.70159,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Ngatuba",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913493 (Budi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557976: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557976"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057380,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Ngatuba",
     "wof:parent_id":1091913493,
     "wof:placetype":"locality",

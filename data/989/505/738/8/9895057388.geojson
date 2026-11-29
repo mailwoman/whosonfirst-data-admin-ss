@@ -9,6 +9,18 @@
     "geom:bbox":"33.47096,4.87135,33.47096,4.87135",
     "geom:latitude":4.87135,
     "geom:longitude":33.47096,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Namonicheck",
+    "gn:country_code":"SS",
+    "gn:dem":582,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557987,
+    "gn:latitude":4.87135,
+    "gn:longitude":33.47096,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Namonicheck",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913517 (Kapoeta North), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557987"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057388,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Namonicheck",
     "wof:parent_id":1091913517,
     "wof:placetype":"locality",
