@@ -9,6 +9,18 @@
     "geom:bbox":"34.10796,5.25934,34.10796,5.25934",
     "geom:latitude":5.25934,
     "geom:longitude":34.10796,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Nanaknak",
+    "gn:country_code":"SS",
+    "gn:dem":462,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557998,
+    "gn:latitude":5.25934,
+    "gn:longitude":34.10796,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Nanaknak",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914791 (Kapoeta East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557998: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557998"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057398,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Nanaknak",
     "wof:parent_id":1091914791,
     "wof:placetype":"locality",

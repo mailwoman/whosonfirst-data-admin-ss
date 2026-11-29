@@ -9,6 +9,18 @@
     "geom:bbox":"32.00771,9.83918,32.00771,9.83918",
     "geom:latitude":9.83918,
     "geom:longitude":32.00771,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Fashoda",
+    "gn:country_code":"SS",
+    "gn:dem":395,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":375458,
+    "gn:latitude":9.83918,
+    "gn:longitude":32.00771,
+    "gn:modification_date":"2012-01-19",
+    "gn:name":"Fashoda",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913653 (Fashoda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 375458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/375458"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057359,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Fashoda",
     "wof:parent_id":1091913653,
     "wof:placetype":"locality",

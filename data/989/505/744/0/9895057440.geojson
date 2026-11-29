@@ -9,6 +9,18 @@
     "geom:bbox":"33.0764,8.71856,33.0764,8.71856",
     "geom:latitude":8.71856,
     "geom:longitude":33.0764,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Roradwei",
+    "gn:country_code":"SS",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13413916,
+    "gn:latitude":8.71856,
+    "gn:longitude":33.0764,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Roradwei",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913609 (Luakpiny/Nasir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13413916: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13413916"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057440,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Roradwei",
     "wof:parent_id":1091913609,
     "wof:placetype":"locality",

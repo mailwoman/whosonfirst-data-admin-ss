@@ -9,6 +9,18 @@
     "geom:bbox":"33.68775,4.21628,33.68775,4.21628",
     "geom:latitude":4.21628,
     "geom:longitude":33.68775,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kadumakuch",
+    "gn:country_code":"SS",
+    "gn:dem":1800,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557982,
+    "gn:latitude":4.21628,
+    "gn:longitude":33.68775,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Kadumakuch",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913493 (Budi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557982: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557982"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057384,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Kadumakuch",
     "wof:parent_id":1091913493,
     "wof:placetype":"locality",

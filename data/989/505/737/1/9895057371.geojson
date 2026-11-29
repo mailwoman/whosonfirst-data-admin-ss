@@ -9,6 +9,18 @@
     "geom:bbox":"33.69921,4.25581,33.69921,4.25581",
     "geom:latitude":4.25581,
     "geom:longitude":33.69921,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Loudo",
+    "gn:country_code":"SS",
+    "gn:dem":1820,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547703,
+    "gn:latitude":4.25581,
+    "gn:longitude":33.69921,
+    "gn:modification_date":"2023-08-07",
+    "gn:name":"Loudo",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913493 (Budi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547703"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057371,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Loudo",
     "wof:parent_id":1091913493,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"29.62,6.51,29.62,6.51",
     "geom:latitude":6.51,
     "geom:longitude":29.62,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Wulu Centre",
+    "gn:country_code":"SS",
+    "gn:dem":469,
+    "gn:elevation":600,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13132872,
+    "gn:latitude":6.51,
+    "gn:longitude":29.62,
+    "gn:modification_date":"2024-12-05",
+    "gn:name":"Wulu Centre",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914495 (Wulu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132872: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132872"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895057436,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Wulu Centre",
     "wof:parent_id":1091914495,
     "wof:placetype":"locality",

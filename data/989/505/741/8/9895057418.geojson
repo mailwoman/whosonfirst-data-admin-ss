@@ -9,6 +9,18 @@
     "geom:bbox":"33.81778,4.68417,33.81778,4.68417",
     "geom:latitude":4.68417,
     "geom:longitude":33.81778,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Lowoyakali",
+    "gn:country_code":"SS",
+    "gn:dem":682,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558019,
+    "gn:latitude":4.68417,
+    "gn:longitude":33.81778,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Lowoyakali",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914791 (Kapoeta East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558019: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558019"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057418,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Lowoyakali",
     "wof:parent_id":1091914791,
     "wof:placetype":"locality",

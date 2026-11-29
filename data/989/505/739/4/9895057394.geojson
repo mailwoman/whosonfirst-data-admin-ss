@@ -9,6 +9,18 @@
     "geom:bbox":"34.06049,5.17068,34.06049,5.17068",
     "geom:latitude":5.17068,
     "geom:longitude":34.06049,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Longleya",
+    "gn:country_code":"SS",
+    "gn:dem":577,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557993,
+    "gn:latitude":5.17068,
+    "gn:longitude":34.06049,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Longleya",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914791 (Kapoeta East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557993: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557993"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057394,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Longleya",
     "wof:parent_id":1091914791,
     "wof:placetype":"locality",

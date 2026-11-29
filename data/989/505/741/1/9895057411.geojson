@@ -9,6 +9,18 @@
     "geom:bbox":"34.51694,5.72556,34.51694,5.72556",
     "geom:latitude":5.72556,
     "geom:longitude":34.51694,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kuron",
+    "gn:country_code":"SS",
+    "gn:dem":815,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558012,
+    "gn:latitude":5.72556,
+    "gn:longitude":34.51694,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Kuron",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091914791 (Kapoeta East), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558012: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558012"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057411,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Kuron",
     "wof:parent_id":1091914791,
     "wof:placetype":"locality",

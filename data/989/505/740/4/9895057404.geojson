@@ -9,6 +9,18 @@
     "geom:bbox":"33.59961,4.13444,33.59961,4.13444",
     "geom:latitude":4.13444,
     "geom:longitude":33.59961,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kikilai",
+    "gn:country_code":"SS",
+    "gn:dem":1079,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558005,
+    "gn:latitude":4.13444,
+    "gn:longitude":33.59961,
+    "gn:modification_date":"2023-09-04",
+    "gn:name":"Kikilai",
+    "gn:timezone":"Africa/Juba",
     "iso:country":"SS",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091913493 (Budi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558005: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558005"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057404,
-    "wof:lastmodified":1795735094,
+    "wof:lastmodified":1795933153,
     "wof:name":"Kikilai",
     "wof:parent_id":1091913493,
     "wof:placetype":"locality",
